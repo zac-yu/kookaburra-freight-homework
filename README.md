@@ -1,0 +1,1 @@
+Configured and tested a AWS environment using IAM, private S3 storage, EC2 deployment, and budget alerts.
